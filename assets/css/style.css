@@ -674,6 +674,51 @@ button {
   color: var(--color-primary);
 }
 
+/* Multi-module card (e.g. Foundry VTT modules) */
+.module-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.module-item + .module-item {
+  border-top: 1px solid var(--color-border-light);
+  margin-top: var(--spacing-sm);
+  padding-top: var(--spacing-sm);
+}
+
+/* Name on the left, links on the right; wraps on narrow cards */
+.module-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 var(--spacing-md);
+}
+
+.module-name {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.module-links {
+  gap: var(--spacing-md);
+}
+
+.module-links .project-link {
+  font-size: var(--font-size-xs);
+  gap: var(--spacing-xs);
+}
+
+.module-description {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
 @media (max-width: 480px) {
   .portfolio-grid {
     grid-template-columns: 1fr;
